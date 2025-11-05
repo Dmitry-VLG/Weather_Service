@@ -32,17 +32,10 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
-### VS Code ###
-.vscode/
-
 ### Mac OS ###
 .DS_Store
 ### Maven
 /target/
-
-### OS
-.DS_Store
-Thumbs.db
 
 ### локальные секреты/настройки
 *.local.properties

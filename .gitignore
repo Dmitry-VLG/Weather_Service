@@ -8,6 +8,7 @@ target/
 .idea/jarRepositories.xml
 .idea/compiler.xml
 .idea/libraries/
+.vscode/
 *.iws
 *.iml
 *.ipr
@@ -36,3 +37,13 @@ build/
 
 ### Mac OS ###
 .DS_Store
+### Maven
+/target/
+
+### OS
+.DS_Store
+Thumbs.db
+
+### локальные секреты/настройки
+*.local.properties
+.env
